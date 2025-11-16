@@ -1,0 +1,19 @@
+From 6298389506a6fdf687b540c9421973a51ea43110 Mon Sep 17 00:00:00 2001
+From: wflrz123 <595119054@qq.com>
+Date: Sun, 16 Nov 2025 12:56:57 +0800
+Subject: [PATCH] kronos_qlib with updated qlib submodule
+
+---
+ qlib | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/qlib b/qlib
+index ac3fe94..70b9903 160000
+--- a/qlib
++++ b/qlib
+@@ -1 +1 @@
+-Subproject commit ac3fe9476f27061a40376c65000b47464a185577
++Subproject commit 70b990399a04e0df080bb8a664fff1dd4115c6e3
+-- 
+2.51.2.windows.1
+
